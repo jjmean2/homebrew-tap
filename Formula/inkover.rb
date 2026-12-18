@@ -2,8 +2,9 @@ class Inkover < Formula
   desc "Annotate screenshots from the clipboard"
   homepage "https://github.com/jjmean2/inkover"
   url "https://github.com/jjmean2/inkover.git",
-      tag:      "v0.1.0",
-      revision: "82781cfe4c488a1335aff8d341effb6d5befbeb9"
+      tag:      "v0.2.0",
+      revision: "7e303789e38cfb595409d472d2e4f83fe9a87441"
+  license "MIT"
   head "https://github.com/jjmean2/inkover.git", branch: "main"
 
   depends_on macos: :ventura
@@ -19,13 +20,11 @@ class Inkover < Formula
     SH
   end
 
-  service do
-    run opt_prefix/"Inkover.app/Contents/MacOS/Inkover"
-    process_type :interactive
-  end
-
   def caveats
     <<~EOS
+      Start the app with `inkover`. To open it at login, turn on
+      "로그인 시 자동 시작" in its menu bar menu (turn it off before uninstalling).
+
       Show the app in Finder's Applications folder (once):
         ln -s #{opt_prefix}/Inkover.app /Applications/
     EOS
