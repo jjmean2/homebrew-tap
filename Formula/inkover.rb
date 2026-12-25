@@ -2,8 +2,8 @@ class Inkover < Formula
   desc "Annotate screenshots from the clipboard"
   homepage "https://github.com/jjmean2/inkover"
   url "https://github.com/jjmean2/inkover.git",
-      tag:      "v0.3.2",
-      revision: "74a45f36124ea8815dacf606e2e2949bb34ecfa7"
+      tag:      "v0.4.0",
+      revision: "40ae0b364cb41753187d88d763e4eee9c4aa78cc"
   license "MIT"
   head "https://github.com/jjmean2/inkover.git", branch: "main"
 
